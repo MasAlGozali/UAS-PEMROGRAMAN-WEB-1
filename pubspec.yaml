@@ -36,7 +36,9 @@ dependencies:
   google_fonts: ^6.1.0
   font_awesome_flutter: ^10.6.0
   fl_chart: ^0.65.0
-  flutter_animate: ^4.5.0  # <--- TAMBAHKAN INI UNTUK ANIMASI
+  flutter_animate: ^4.5.0
+  pdf: ^3.10.4      # <--- Perhatikan: Hanya 2 spasi dari kiri (sejajar dg atasnya)
+  printing: ^5.11.0 # <--- Perhatikan: Hanya 2 spasi dari kiri
 
 dev_dependencies:
   flutter_test:
